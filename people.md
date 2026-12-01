@@ -58,10 +58,6 @@ permalink: /people/
               {% if profile.lab_admin %}
               <img src="{{site.baseurl}}/images/crown_logo.png" class="layer-1">              
               {% endif %}
-              <!-- 신입생인 경우, 새싹 로고 추가 --> 
-              {% if profile.newbie %}
-              <img src="{{site.baseurl}}/images/newbie_logo.png" class="layer-1">              
-              {% endif %}
             </a>
           {% else %}
             <a href="{{ site.baseurl }}{{ profile.url }}"><img class="profile-thumbnail" src="http://evansheline.com/wp-content/uploads/2011/02/facebook-Storm-Trooper.jpg"></a>
