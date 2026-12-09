@@ -23,7 +23,7 @@ Hello! My name is Jisu Kim and I’m a graduate student in High Dimensional Mult
 ### Education
 
 * Seoul National University (2026.03 ~ Present)
-    - Ph.D. Student in Statistics
+    - Ph.D. in Statistics
 * Seoul National University (2024.03 ~ 2026.02)
     - M.S. in Statistics
 * Korea University (2024.02)

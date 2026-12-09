@@ -5,37 +5,37 @@ end_date: 2027-01-29
 venue: SUNY Korea
 hidden: true   # true이면 Workshop 목록에서 링크 없이 'Program coming soon'으로 표시 (상세 페이지 주소 자체는 공개됨); 일정 확정되면 false로 바꾸기
 session:
-  - day: "Day 1 (August 26)"
+  - day: "Day 1 (January 28)"
     session: "Registration"
     session_id: "register"
     type: "break"
-    session_time: "13:00–13:30"
+    session_time: "13:00–13:20"
  
   # Session 1
-  - day: "Day 1 (August 26)"
+  - day: "Day 1 (January 28)"
     session: "Session 1"
-    session_chair: 황서화
+    session_chair: OOO
     session_id: "session-1"
-    session_time: "13:30–10:45"
+    session_time: "13:20–14:20"
     type: "talk"
-    title: "Modern Developments in Sequential Testing and E-Processes"
-    speaker: "박동현 (Seoul National University)"
+    title: "TBA"
+    speaker: "OOO"
     abstract: 
       
  
-  - day: "Day 1 (August 26)"
+  - day: "Day 1 (January 28)"
     session_id: "session-1"
     type: "talk"
-    title: "Nonparametric Empirical Bayes Inference for Linear Mixed Models with Mean-Variance Dependence"
-    speaker: "홍지민 (Sookmyung Women's University)"
+    title: "TBA"
+    speaker: "OOO"
     abstract: 
       
  
-  - day: "Day 1 (August 26)"
+  - day: "Day 1 (January 28)"
     session_id: "session-1"
     type: "talk"
-    title: "Controlling the False Discovery Rate: Knockoffs and Their Application"
-    speaker: "강병조 (Seoul National University)"
+    title: "TBA"
+    speaker: "OOO"
     abstract: 
       
  
@@ -48,166 +48,170 @@ session:
  
  
   # Session 2
-  - day: "Day 1 (August 26)"
+  - day: "Day 1 (January 28)"
     session: "Session 2"
-    session_chair: 김규환
+    session_chair: OOO
     session_id: "session-2"
-    session_time: "11:00–11:45"
+    session_time: "14:35–15:15"
     type: "talk"
-    title: "Robust Conformal Prediction via Simes Aggregation of Multiple p-values"
-    speaker: "박지호 (Seoul National University)"
+    title: "TBA"
+    speaker: "OOO"
     abstract: 
       
  
-  - day: "Day 1 (August 26)"
+  - day: "Day 1 (January 28)"
     session_id: "session-2"
     type: "talk"
-    title: "PAC-calibrated Regression Tolerance Intervals: From Marginal to Conditional Guarantees"
-    speaker: "김지수 (Seoul National University)"
+    title: "TBA"
+    speaker: "OOO"
     abstract: 
       
- 
- 
-  # 점심식사
-  - day: "Day 1 (August 26)"
-    session: "Lunch"
-    session_id: "lunch"
-    type: "break"
-    location: "두레미담"
- 
-  # Session 3
-  - day: "Day 1 (August 26)"
-    session: "Session 3"
-    session_chair: 김현성
-    session_id: "session-3"
-    session_time: "14:00–15:10"
-    type: "talk"
-    title: "Transfer Learning for Variable Selection and FDR Control"
-    speaker: "손유안 (Seoul National University)"
-    abstract: 
-      
- 
-  - day: "Day 1 (August 26)"
-    session_id: "session-3"
-    type: "talk"
-    title: "FDR Control of Mirror and Knockoff+ Thresholds under Dependences"
-    speaker: "김규환 박사 (Seoul National University)"
-    abstract: 
-      
- 
-  - day: "Day 1 (August 26)"
-    session_id: "session-3"
-    type: "talk"
-    title: "Active Hypothesis Testing"
-    speaker: "황서화 박사 (Seoul National University)"
-    abstract: 
-      
- 
+    
   # Coffee break
-  - day: "Day 1 (August 26)"
+  - day: "Day 1 (January 28)"
     session: "☕ Coffee Break"
-    session_id: "coffee-2"
+    session_id: "coffee-1"
     type: "break"
-    session_time: "15:10–16:20"
+    session_time: "15:15–15:45"
  
+
+   # Session 3
+  - day: "Day 1 (January 28)"
+    session: "Session 3"
+    session_chair: OOO
+    session_id: "session-3"
+    session_time: "15:45–16:45"
+    type: "talk"
+    title: "TBA"
+    speaker: "OOO"
+    abstract: 
+ 
+  - day: "Day 1 (January 28)"
+    session_id: "session-3"
+    type: "talk"
+    title: "TBA"
+    speaker: "OOO"
+    abstract: 
+
+  - day: "Day 1 (January 28)"
+    session_id: "session-3"
+    type: "talk"
+    title: "TBA"
+    speaker: "OOO"
+    abstract: 
+
  
   # Session 4
-  - day: "Day 1 (August 26)"
+  - day: "Day 1 (January 28)"
     session: "Session 4"
-    session_chair: 송휘종
+    session_chair: OOO
     session_id: "session-4"
-    session_time: "16:20–17:05"
+    session_time: "17:00–18:00"
     type: "talk"
-    title: "Robust Null Density Estimation via Adaptive Tail Reconstruction for Large-scale Multiple Testing"
-    speaker: "김규람 (Seoul National University)"
+    title: "TBA"
+    speaker: "OOO"
     abstract: 
-      
  
-  - day: "Day 1 (August 26)"
+  - day: "Day 1 (January 28)"
     session_id: "session-4"
     type: "talk"
-    title: "Classification of High-Dimensional Tensor Data"
-    speaker: "오승연 (Seoul National University)"
+    title: "TBA"
+    speaker: "OOO"
     abstract: 
-      
- 
- 
-  # # Coffee break
-  # - day: "Day 1 (August 26)"
-  #   session: "☕ Coffee Break"
-  #   session_id: "coffee-3"
-  #   type: "break"
-  #   session_time: "15:45–16:50"
-  
- 
+
+  - day: "Day 1 (January 28)"
+    session_id: "session-4"
+    type: "talk"
+    title: "TBA"
+    speaker: "OOO"
+    abstract: 
+
  
   # 저녁식사
-  - day: "Day 1 (August 26)"
+  - day: "Day 1 (January 28)"
     session: "Dinner"
     session_id: "dinner"
     type: "break"
-    location: "외래향"
+    location: "TBA"
  
+  # 숙박
+  - day: "Day 1 (January 28)"
+    session: "Accommodation"
+    session_id: "Accommodation"
+    type: "break"
+    location: "Incheon Global Campus Guest House"
  
  
   ### Day 2
+  # 아침식사
+  - day: "Day 2 (January 29)"
+    session: "Breakfast"
+    session_id: "breakfast"
+    type: "break"
+    location: "TBA"
+
+
   # Session 5
-  - day: "Day 2 (August 27)"
+  - day: "Day 2 (January 29)"
     session: "Session 5"
-    session_chair: 김지수
+    session_chair: OOO
     session_id: "session-5"
-    session_time: "10:00–10:40"
+    session_time: "09:45–10:45"
     type: "talk"
-    title: "An Adaptive Empirical Bayes Confidence Interval for Mean Estimation under Mean-Variance Dependence"
-    speaker: "송채원 (Sookmyung Women's University)"
+    title: "TBA"
+    speaker: "OOO"
+    abstract: 
+      
+  - day: "Day 2 (January 29)"
+    session_id: "session-5"
+    type: "talk"
+    title: "TBA"
+    speaker: "OOO"
+    abstract: 
+
+  - day: "Day 2 (January 29)"
+    session_id: "session-5"
+    type: "talk"
+    title: "TBA"
+    speaker: "OOO"
     abstract: 
       
  
-  - day: "Day 2 (August 27)"
-    session_id: "session-5"
-    type: "talk"
-    title: "Empirical Bayes for Dependent Data"
-    speaker: "송휘종 (Seoul National University)"
-    abstract: 
-      
- 
-  # # Coffee break
-  # - day: "Day 2 (August 27)"
-  #   session: "☕ Coffee Break"
-  #   session_id: "coffee-5"
-  #   type: "break"
-  #   session_time: "10:40–11:00"
- 
- 
-  # Session 6
-  - day: "Day 2 (August 27)"
+   # Session 6
+  - day: "Day 2 (January 29)"
     session: "Session 6"
-    session_chair: 오승연
+    session_chair: OOO
     session_id: "session-6"
-    session_time: "11:00–11:45"
+    session_time: "11:00–12:00"
     type: "talk"
-    title: "Empirical Bayes Principal Fitted Components"
-    speaker: "허종원 (Seoul National University)"
+    title: "TBA"
+    speaker: "OOO"
     abstract: 
       
- 
-  - day: "Day 2 (August 27)"
+  - day: "Day 2 (January 29)"
     session_id: "session-6"
     type: "talk"
-    title: "Empirical Bayes Functional Principal Component Analysis"
-    speaker: "김현성 (Seoul National University)"
+    title: "TBA"
+    speaker: "OOO"
     abstract: 
-      
+
+  - day: "Day 2 (January 29)"
+    session_id: "session-6"
+    type: "talk"
+    title: "TBA"
+    speaker: "OOO"
+    abstract: 
+
  
   # 점심식사
-  - day: "Day 2 (August 27)"
+  - day: "Day 2 (January 29)"
     session: "Lunch"
     session_id: "lunch"
     type: "break"
-    location: "두레미담"
+    location: "TBA"
  
   # Closing
-  - day: "Day 2 (August 27)"
+  - day: "Day 2 (January 29)"
     session: "Closing Remark"
     session_id: "closing"
     type: "break"
@@ -237,7 +241,7 @@ Through presentations and discussions, the workshop seeks to foster the exchange
  
 ## Date & Venue
  
-- January 28, 2027, 13:00 – January 29, 2027, 12:00
+- January 28, 2027, 13:00 – January 29, 2027, 13:00
 - SUNY Korea
 
 ---
@@ -245,8 +249,11 @@ Through presentations and discussions, the workshop seeks to foster the exchange
 ## Registration & Support
  
 - No registration fee
-- Three meals provided (1/28(Dinner), 1/29(Breakfast, Lunch))
-- Accommodation provided (Incheon Global Campus Guest House)
+- Three meals and accommodation provided.
+  - Dinner on 1/28, Breakfast and Lunch on 1/29
+  - Incheon Global Campus Guest House
+
+*(IMPORTANT: Pre-registration is now closed.)*
 
 ---
  
@@ -273,7 +280,7 @@ Through presentations and discussions, the workshop seeks to foster the exchange
 	2. 설치 스크립트
 	* 지도 퍼가기 서비스를 2개 이상 넣을 경우, 설치 스크립트는 하나만 삽입합니다.
 -->
-<script charset="UTF-8" class="daum_roughmap_loader_script" src="https://ssl.daumcdn.net/dmaps/map_js_init/roughmapLoader.js"></script>
+<script charset="UTF-8" class="daum_roughmap_loader_script" src="https://ssl.kakaocdn.net/dmaps/map_js_init/roughmapLoader.js"></script>
 
 <!-- 3. 실행 스크립트 -->
 <script charset="UTF-8">
@@ -285,7 +292,12 @@ Through presentations and discussions, the workshop seeks to foster the exchange
 	}).render();
 </script>
  
- 
+
+<br>
+#### TBA (Dinner)
+
+
+
 <br>
 #### Incheon Global Campus Guest House (Accommodation)
  
@@ -305,9 +317,9 @@ Through presentations and discussions, the workshop seeks to foster the exchange
 
  
  
- 
 <br>
-#### TBA (Dinner)
+#### TBA (Breakfast)
+
 
  
 

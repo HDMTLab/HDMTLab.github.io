@@ -23,7 +23,7 @@ Hello, my name is Seungyeon Oh. I am a Ph.D. student in Statistics with interest
 ### Education
 
 * Seoul National University (2026.03 ~ Present)
-    - Ph.D. Student in Statistics
+    - Ph.D. in Statistics
 * Sookmyung Women’s University (2022.08 ~ 2024.08)
     - M.S. in Statistics
 * Sookmyung Women’s University (2018.03 ~ 2022.02)

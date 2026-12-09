@@ -23,7 +23,7 @@ I'm interested in research that deals with high-dimensional data.
 ### Education
 
 * Seoul National University (2025.09 ~ Present)
-    - Ph.D. Student in Statistics (Integrated M.S.-Ph.D.)
+    - Ph.D. in Statistics (Integrated M.S.-Ph.D.)
 * Inha University (2021.03 ~ 2025.02)
     - B.S. in Data Science
 

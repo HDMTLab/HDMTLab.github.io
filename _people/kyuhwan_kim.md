@@ -40,7 +40,7 @@ I’ve had interests in multiple hypothese testing and high-dimenstional variabl
 
 ### Research Interests
 
-* Multiple hypothese testing
+* Multiple hypotheses testing
 * Variable selection
 
 
