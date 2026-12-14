@@ -13,29 +13,29 @@ session:
  
   # Session 1
   - day: "Day 1 (January 28)"
-    session: "Session 1"
+    session: "Session 1: Empirical Bayes and Large-Scale Inference"
     session_chair: OOO
     session_id: "session-1"
     session_time: "13:20–14:20"
     type: "talk"
-    title: "TBA"
-    speaker: "OOO"
+    title: "Bandit with NPMLE"
+    speaker: "황서화 (서울대학교)"
     abstract: 
       
  
   - day: "Day 1 (January 28)"
     session_id: "session-1"
     type: "talk"
-    title: "TBA"
-    speaker: "OOO"
+    title: "Nonparametric Empirical Bayes Inference for Linear Mixed Models with Mean-Variance Dependence"
+    speaker: "홍지민 (숙명여자대학교)"
     abstract: 
       
  
   - day: "Day 1 (January 28)"
     session_id: "session-1"
     type: "talk"
-    title: "TBA"
-    speaker: "OOO"
+    title: "From Null Estimation Consistency to Testing Performance"
+    speaker: "김규람 (서울대학교)"
     abstract: 
       
  
@@ -49,21 +49,21 @@ session:
  
   # Session 2
   - day: "Day 1 (January 28)"
-    session: "Session 2"
+    session: "Session 2: Shrinkage Estimation Using Multi-Source Data"
     session_chair: OOO
     session_id: "session-2"
     session_time: "14:35–15:15"
     type: "talk"
-    title: "TBA"
-    speaker: "OOO"
+    title: "From Bayes to Empirical Bayes: Shrinkage Estimation of Normal Means in Transfer Learning"
+    speaker: "오승연 (서울대학교)"
     abstract: 
       
  
   - day: "Day 1 (January 28)"
     session_id: "session-2"
     type: "talk"
-    title: "TBA"
-    speaker: "OOO"
+    title: "Simultaneous Mean Vector Estimation with Side Information"
+    speaker: "송휘종 (서울대학교)"
     abstract: 
       
     
@@ -77,53 +77,53 @@ session:
 
    # Session 3
   - day: "Day 1 (January 28)"
-    session: "Session 3"
+    session: "Session 3: High-Dimensional Inference: Graphical Models and Two-Sample Testing"
     session_chair: OOO
     session_id: "session-3"
     session_time: "15:45–16:45"
     type: "talk"
-    title: "TBA"
-    speaker: "OOO"
+    title: "Graphical Model Inference with Erosely Measured Data "
+    speaker: "손유안 (서울대학교)"
     abstract: 
  
   - day: "Day 1 (January 28)"
     session_id: "session-3"
     type: "talk"
-    title: "TBA"
-    speaker: "OOO"
+    title: "Differential Network Inference for High-Dimensional Markov Networks"
+    speaker: "김현성 (서울대학교)"
     abstract: 
 
   - day: "Day 1 (January 28)"
     session_id: "session-3"
     type: "talk"
-    title: "TBA"
-    speaker: "OOO"
+    title: "Nonparametric Two-Sample Tests of High-Dimensional Mean Vectors via Random Integration"
+    speaker: "홍연정 (덕성여자대학교)"
     abstract: 
 
  
   # Session 4
   - day: "Day 1 (January 28)"
-    session: "Session 4"
+    session: "Session 4: Conformal Prediction, Selective Inference, and Data Thinning"
     session_chair: OOO
     session_id: "session-4"
     session_time: "17:00–18:00"
     type: "talk"
-    title: "TBA"
-    speaker: "OOO"
+    title: "Post-Selection Inference and Conformal Prediction: FCR Control and Informative Prediction Sets"
+    speaker: "김지수 (서울대학교)"
     abstract: 
  
   - day: "Day 1 (January 28)"
     session_id: "session-4"
     type: "talk"
-    title: "TBA"
-    speaker: "OOO"
+    title: "Quasi-Concavity and Conditional Coverage in Simes-Aggregated Conformal Prediction"
+    speaker: "박지호 (서울대학교)"
     abstract: 
 
   - day: "Day 1 (January 28)"
     session_id: "session-4"
     type: "talk"
-    title: "TBA"
-    speaker: "OOO"
+    title: "Generalized Data Thinning Using Sufficient Statistics"
+    speaker: "박선우 (덕성여자대학교)"
     abstract: 
 
  
@@ -153,53 +153,53 @@ session:
 
   # Session 5
   - day: "Day 2 (January 29)"
-    session: "Session 5"
+    session: "Session 5: E-Values and E-Processes"
     session_chair: OOO
     session_id: "session-5"
     session_time: "09:45–10:45"
     type: "talk"
-    title: "TBA"
-    speaker: "OOO"
+    title: "A General Framework for E-Process Stopping Rules in Best-Arm Identification"
+    speaker: "박동현 (서울대학교)"
     abstract: 
       
   - day: "Day 2 (January 29)"
     session_id: "session-5"
     type: "talk"
-    title: "TBA"
-    speaker: "OOO"
+    title: "Change Point Detection for Copula-Based Markov Processes Using E-Processes"
+    speaker: "허종원 (서울대학교)"
     abstract: 
 
   - day: "Day 2 (January 29)"
     session_id: "session-5"
     type: "talk"
-    title: "TBA"
-    speaker: "OOO"
+    title: "e-GAI: e-value-based Generalized α-Investing for Online False Discovery Rate Control"
+    speaker: "임예빈 (덕성여자대학교)"
     abstract: 
       
  
    # Session 6
   - day: "Day 2 (January 29)"
-    session: "Session 6"
+    session: "Session 6: Knockoffs and FDR Control"
     session_chair: OOO
     session_id: "session-6"
     session_time: "11:00–12:00"
     type: "talk"
-    title: "TBA"
-    speaker: "OOO"
+    title: "Beyond FDR Control: Improving the Power and Stability of Knockoff Methods"
+    speaker: "강병조 (서울대학교)"
     abstract: 
       
   - day: "Day 2 (January 29)"
     session_id: "session-6"
     type: "talk"
     title: "TBA"
-    speaker: "OOO"
+    speaker: "김규환 (서울대학교)"
     abstract: 
 
   - day: "Day 2 (January 29)"
     session_id: "session-6"
     type: "talk"
-    title: "TBA"
-    speaker: "OOO"
+    title: "Paired p-value Based FDR Control in Generalized Linear Models under Arbitrary Dependence"
+    speaker: "김소연 (덕성여자대학교)"
     abstract: 
 
  
