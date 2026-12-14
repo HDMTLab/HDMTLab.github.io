@@ -49,7 +49,7 @@ session:
  
   # Session 2
   - day: "Day 1 (January 28)"
-    session: "Session 2: Shrinkage Estimation Using Multi-Source Data"
+    session: "Session 2: Shrinkage Estimation using Auxiliary Information"
     session_chair: OOO
     session_id: "session-2"
     session_time: "14:35–15:15"
@@ -179,7 +179,7 @@ session:
  
    # Session 6
   - day: "Day 2 (January 29)"
-    session: "Session 6: Knockoffs and FDR Control"
+    session: "Session 6: Multiple Testing and FDR Control"
     session_chair: OOO
     session_id: "session-6"
     session_time: "11:00–12:00"
@@ -191,7 +191,7 @@ session:
   - day: "Day 2 (January 29)"
     session_id: "session-6"
     type: "talk"
-    title: "TBA"
+    title: "Adaptive Multiple Testing with Masked p-Values"
     speaker: "김규환 (서울대학교)"
     abstract: 
 
