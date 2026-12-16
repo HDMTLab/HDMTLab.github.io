@@ -22,11 +22,11 @@ Hello, my name is Hwijong Song and I'm graduate student in High Dimensional Mult
 
 ### Education
 
-* Seoul National University (2026.09 ~ Present)
+- Seoul National University (2026.09 ~ Present)
     - Ph.D. in Statistics
-* Seoul National University (2024.09 ~ 2026.08)
+- Seoul National University (2024.09 ~ 2026.08)
     - M.S. in Statistics
-* Hanyang University (2021.03 ~ 2024.08)
+- Hanyang University (2021.03 ~ 2024.08)
 	- B.S. in Mathematics (minor in Finance)
 	- Summa Cum Laude
 
@@ -34,6 +34,6 @@ Hello, my name is Hwijong Song and I'm graduate student in High Dimensional Mult
 
 ### Research Interests
 
-* High Dimensional Testing
-* Mean Vector Theory
-* Multiple Testing
+- High Dimensional Testing
+- Mean Vector Theory
+- Multiple Testing

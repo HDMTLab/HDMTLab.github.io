@@ -22,25 +22,25 @@ I’ve had interests in multiple hypothese testing and high-dimenstional variabl
 
 ### Experience
 
-* Institute for Data Innovation in Science, SNU (2026.09 ~ )
+- Institute for Data Innovation in Science, SNU (2026.09 ~ )
     - Post-doctoral researcher
 
 <hr>
 
 ### Education
 
-* Seoul National University (2021.09 ~ 2026.08)
+- Seoul National University (2021.09 ~ 2026.08)
     - Ph.D in Statistics
-* Chung-Ang University (2019.03 ~ 2021.02)
+- Chung-Ang University (2019.03 ~ 2021.02)
     - M.A. in  Statistics
-* Chung-Ang University (2015.03 ~ 2019.02)
+- Chung-Ang University (2015.03 ~ 2019.02)
     - B.A. in Applied Statistics
 
 <hr>
 
 ### Research Interests
 
-* Multiple hypotheses testing
-* Variable selection
+- Multiple hypotheses testing
+- Variable selection
 
 

@@ -22,28 +22,28 @@ Hello, my name is Seohwa Hwang and I am a post-doctoral researcher of Statistics
 
 ### Experience
 
-* Seoul National University (2026.03 ~ )
+- Seoul National University (2026.03 ~ )
     - Post-doctoral researcher
 
 <hr>
 
 ### Education
 
-* Seoul National University (2022.03 ~ 2026.02)
+- Seoul National University (2022.03 ~ 2026.02)
     - Ph.D. in Statistics
-* Seoul National University (2020.03 ~ 2022.02)
+- Seoul National University (2020.03 ~ 2022.02)
     - M.S. in Bioinformatics
-* Seoul National University (2012.03 ~ 2018.02)
+- Seoul National University (2012.03 ~ 2018.02)
     - B.S. in Nursing (Minor in Statistics and Bioethics)
 
 <hr>
 
 ### Research Interests
 
-* Multiple hypotheses testing
-* copula
-* Online FDR
-* Statistical Methods available for small sample sizes
+- Multiple hypotheses testing
+- copula
+- Online FDR
+- Statistical Methods available for small sample sizes
 
 <hr>
 

@@ -3,7 +3,7 @@ name: Jisu Kim
 position: phd
 avatar: jisu_kim.jpeg
 twitter:
-joined: 2024-1
+joined: 2026-1
 ---
 
 <img width="300" src="{{site.baseurl}}/images/people/{{page.avatar}}" data-action="zoom">
@@ -22,17 +22,17 @@ Hello! My name is Jisu Kim and I’m a graduate student in High Dimensional Mult
 
 ### Education
 
-* Seoul National University (2026.03 ~ Present)
+- Seoul National University (2026.03 ~ Present)
     - Ph.D. in Statistics
-* Seoul National University (2024.03 ~ 2026.02)
+- Seoul National University (2024.03 ~ 2026.02)
     - M.S. in Statistics
-* Korea University (2024.02)
+- Korea University (2024.02)
     - B.S. in Statistics
 
 <hr>
 
 ### Research Interests
 
-* Conformal Prediction
-* Distribution-free Statistical Inference
-* High-dimensional Learning Theory
+- Conformal Prediction
+- Distribution-free Statistical Inference
+- High-dimensional Learning Theory

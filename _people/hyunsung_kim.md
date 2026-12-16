@@ -25,19 +25,19 @@ My research interests include functional, high-dimensional data analysis.
 
 ### Education
 
-* Seoul National University (2023.03 ~ Present)
+- Seoul National University (2023.03 ~ Present)
     - Ph.D. in Statistics
-* Chung-Ang University (2019.03 ~ 2021.02)
+- Chung-Ang University (2019.03 ~ 2021.02)
     - M.A. in Statistics
-* Chung-Ang University (2013.03 ~ 2019.02)
+- Chung-Ang University (2013.03 ~ 2019.02)
     - B.A. in Applied Statistics
 
 <hr>
 
 ### Research Interests
 
-* Functional data analysis
-* High-dimensional data analysis
+- Functional data analysis
+- High-dimensional data analysis
 
 <hr>
 

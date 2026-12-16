@@ -3,7 +3,7 @@ name: YuAn Son
 position: phd
 avatar: yuan_son.jpeg
 twitter:
-joined: 2027-2
+joined: 2027-1
 ---
 
 <img width="300" src="{{site.baseurl}}/images/people/{{page.avatar}}" data-action="zoom">
@@ -22,9 +22,9 @@ I'm interested in research that deals with high-dimensional data.
 
 ### Education
 
-* Seoul National University (2025.09 ~ Present)
+- Seoul National University (2025.09 ~ Present)
     - Ph.D. in Statistics (Integrated M.S.-Ph.D.)
-* Inha University (2021.03 ~ 2025.02)
+- Inha University (2021.03 ~ 2025.02)
     - B.S. in Data Science
 
 <hr>
